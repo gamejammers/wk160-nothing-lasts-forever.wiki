@@ -1,6 +1,8 @@
 # Nothing Lasts Forever
 [Weekly Game Jam #160](https://itch.io/jam/weekly-game-jam-160)
 
+* [Discord](https://discord.gg/nvGF4rw)
+
 ## The Idea
 *** Work in Progress ***
 * the game is basically a side scrolling action game, where the environment is constantly falling apart / disappearing
