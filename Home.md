@@ -12,6 +12,4 @@
 * and there are aliens there too
 * like so a sort of sci-fi horror western mashup
 * action platformer
-* I think he was trying to combine your idea of an arena based action game
-* and his idea for
-* dynamic (con/de)struction of environments
+* combine idea of an arena based action game and dynamic (con/de)struction of environments)
