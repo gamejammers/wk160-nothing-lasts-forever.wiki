@@ -1,7 +1,7 @@
 # Nothing Lasts Forever
 
 ## The Idea
-*** Work in Progress ***
+### Work in Progress
 * the game is basically a side scrolling action game, where the environment is constantly falling apart / disappearing
 * you kill enemies to collect resources and spend resources to recreate the environment (placing platforms and such)
 * thematically, the game takes place in an old mine in the wild american west
